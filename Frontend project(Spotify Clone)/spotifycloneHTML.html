@@ -1,0 +1,706 @@
+<!-- Spotify Clone -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="spotifycloneCSS.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+    <link rel="icon" href="spotifylogo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar hideat800">                                         <!-- Sidebar -->
+        <div class="nav">                                                       <!-- Sidebar Nav -->
+            <div class="nav-option">
+                <span class="material-symbols-outlined navhover">home</span>
+                <a class="navhover" href="#">Home</a>
+            </div>
+            <div class="nav-option">
+                <span class="material-symbols-outlined navhover">search</span>
+                <a class="navhover" href="#">Search</a>
+            </div>
+        </div>
+            
+        <div class="library">                                                   <!-- Sidebar Library -->
+            <div class="library-options">
+                <div class="nav-option">
+                    <span class="material-symbols-outlined navhover">library_music</span>
+                    <a class="navhover" href="#">Your Library</a>
+                </div>
+                <div class="library-icons">
+                    <span class="material-symbols-outlined">add_2</span>
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </div>
+            </div>
+            <div class="library-boxes">
+                <div class="lib-box">
+                    <p class="lib-box-p1">Create your first playlist</p>
+                    <p class="lib-box-p2">It's easy, we'll help you</p>
+                    <button class="lib-button">Create playlist</button>
+                </div>
+                <div class="lib-box">
+                    <p class="lib-box-p1">Let's find some podcasts to follow</p>
+                    <p class="lib-box-p2">We'll keep you updated on new episodes</p>
+                    <button class="lib-button">Browse podcasts</button>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="main-content">                                              <!-- Main Content-->               
+            <div class="sticky-nav">                                            <!-- Sticky navbar -->
+            <div class="sticky-nav-icons">
+                <div>
+                    <span class="material-symbols-outlined">chevron_backward</span>
+                </div>
+                <div>
+                    <span class="material-symbols-outlined">chevron_forward</span>
+                </div>
+            </div>
+            <div class="sticky-nav-buttons">
+                <button class="lib-button hideat1000">Explore Premium</button>
+                <button class="sticky-nav-btn2 hideat1000">
+                    <span class="material-symbols-outlined">arrow_circle_down</span>Install App
+                </button>
+                <button class="sticky-nav-user">
+                    <span class="material-symbols-outlined">person</span>
+                </button>
+            </div>
+            </div>
+
+            <div class="filter-buttons">                                        <!-- Filter buttons -->
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Music</button>
+                <button class="filter-btn">Podcasts</button>
+            </div>
+
+            <div class="cards">                                                 <!-- Cards -->               
+                <div class="topcards-container">                                <!-- Cards Section-1 top -->
+                    <div class="card-top">
+                        <div class="topcard-img-wrapper">
+                            <p><img src="topimage1.webp" alt="cardimage">Saiyaara (from "Saiyaara")</p>
+                        </div>
+                        <img src="cardplaycircle.png" class="topcardplay-btn" alt="cardplaycircle">
+                    </div>
+                    <div class="card-top">
+                        <div class="topcard-img-wrapper">
+                            <p><img src="topimage2.webp" alt="cardimage">Humnava Mere (by: Jubin Nautiyal)</p>
+                        </div>
+                        <img src="cardplaycircle.png" class="topcardplay-btn" alt="cardplaycircle">
+                    </div>
+                    <div class="card-top hideat1000">
+                        <div class="topcard-img-wrapper">
+                            <p><img src="topimage3.webp" alt="cardimage">Ranjha (by: B Praak, Jasleen Royal and Romy Madley)</p>
+                        </div>
+                        <img src="cardplaycircle.png" class="topcardplay-btn" alt="cardplaycircle">
+                    </div>
+                    <div class="card-top hideat1000">
+                        <div class="topcard-img-wrapper">
+                            <p><img src="topimage4.webp" alt="cardimage">Kaun Tujhe (M.S. Dhoni: The Untold Story)</p>
+                        </div>
+                        <img src="cardplaycircle.png" class="topcardplay-btn" alt="cardplaycircle">
+                    </div>
+                    <div class="card-top hideat1000">
+                        <div class="topcard-img-wrapper">
+                            <p><img src="topimage5.webp" alt="cardimage">Gehra Hua (Lyrical Dhurandar)</p>
+                        </div>
+                        <img src="cardplaycircle.png" class="topcardplay-btn" alt="cardplaycircle">
+                    </div>
+                </div>
+                <br>
+                <br>
+                <br>
+
+                <h2>Recommended for today</h2>                                  <!-- Cards Section-2 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="card2img.jpeg" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Mahiye</p>
+                        <p class="card-info cardunderline">Soft romantic vibes for a calm mood.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="card3img.jpeg" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Rahat Fateh's</p>
+                        <p class="card-info cardunderline">Emotional melodies that hit the heart.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="card4img.jpeg" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Naa Ready</p>
+                        <p class="card-info cardunderline">High-energy beats to power your day.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="card5img.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Sajda Ve</p>
+                        <p class="card-info cardunderline">Soulful love songs with deep feels.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="card6img.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Live Acoustic</p>
+                        <p class="card-info cardunderline">Pure vocals and raw live performances.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="card7img.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Bollywood Hits</p>
+                        <p class="card-info cardunderline">Today's most loved Bollywood tracks.</p>
+                    </div>
+                </div>
+
+                <h2>Famous Artists</h2>                                         <!-- Cards Section-3 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="singersimage1.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Arijit Singh</p>
+                        <p class="card-info cardunderline">Soulful melodies that touch the heart.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="singersimage2.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Jubin Nautiyal</p>
+                        <p class="card-info cardunderline">Romantic hits with pure emotions.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="singersimage3.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Diljit Dosanjh</p>
+                        <p class="card-info cardunderline">Punjabi swag with global vibes.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="singersimage4.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Sonu Nigam</p>
+                        <p class="card-info cardunderline">Timeless classics and golden melodies.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="singersimage5.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Badshah</p>
+                        <p class="card-info cardunderline">Party anthems with desi beats.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="singersimage6.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Atif Aslam</p>
+                        <p class="card-info cardunderline">Emotional love songs with a soft touch.</p>
+                    </div>
+                </div>
+
+                <h2>Honey Singh | T-Series</h2>                                 <!-- Cards Section-4 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="honeysingh1.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Desi Kalakaar</p>
+                        <p class="card-info cardunderline">Pure desi vibe with global sound.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="honeysingh2.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Dheere Dheere</p>
+                        <p class="card-info cardunderline">Non-stop Yo Yo Honey Singh hits.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="honeysingh3.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Blue Eyes | Yo Yo</p>
+                        <p class="card-info cardunderline">Iconic Honey Singh party anthem.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="honeysingh4.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">One Bottle Down</p>
+                        <p class="card-info cardunderline">All-time hit songs by Honey Singh.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="honeysingh5.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Millionaire</p>
+                        <p class="card-info cardunderline">Attitude-filled tracks with heavy bass.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="honeysingh6.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Lungi Dance</p>
+                        <p class="card-info cardunderline">Classic Punjabi swag and beats.</p>
+                    </div>
+                </div>
+
+                <h2>Hits of 2025</h2>                                           <!-- Cards Section-5 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage1.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Hits of 2025</p>
+                        <p class="card-info cardunderline">The biggest songs defining the year.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage2.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Punjabi Hits</p>
+                        <p class="card-info cardunderline">Top Punjabi tracks everyone's playing.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage3.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Hindi Hits</p>
+                        <p class="card-info cardunderline">The most loved Hindi songs of the year.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage4.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Desi Hits</p>
+                        <p class="card-info cardunderline">Hard-hitting desi rap and hip-hop anthems.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage5.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">K-Pop Hits</p>
+                        <p class="card-info cardunderline">The hottest K-pop tracks right now.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage6.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Electronic Hits</p>
+                        <p class="card-info cardunderline">High-energy beats for nonstop movement.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage7.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Haryanvi Hits</p>
+                        <p class="card-info cardunderline">Trending Haryanvi tracks you can't miss.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="nightstyledimage8.png" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Tamil Hits</p>
+                        <p class="card-info cardunderline">Popular Tamil songs making waves this..</p>
+                    </div>
+                </div>
+
+                <h2>Foreign beats</h2>                                          <!-- Cards Section-6 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage1.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Alternative Rock</p>
+                        <p class="card-info cardunderline">Essential alternative rock tracks from..</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage2.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Moonlight Pop</p>
+                        <p class="card-info cardunderline">Dreamy pop hits to vibe under the stars..</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage3.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Late Night Feels</p>
+                        <p class="card-info cardunderline">Moody tracks for calm nights and deep..</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage4.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">J-Pop Essentials</p>
+                        <p class="card-info cardunderline">The biggest Japanese pop hits, all in one..</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage5.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Video Playlist</p>
+                        <p class="card-info cardunderline">Watch the hottest music videos right..</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage6.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Indie Chill</p>
+                        <p class="card-info cardunderline">Relaxed indie tracks for focused listening</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage7.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Epic Soundtracks</p>
+                        <p class="card-info cardunderline">Powerful music from movies and series</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage8.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Electronic Drive</p>
+                        <p class="card-info cardunderline">High-energy beats for long drives</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage9.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Viral Hits</p>
+                        <p class="card-info cardunderline">Songs everyone is talking about</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage10.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">New Music Mix</p>
+                        <p class="card-info cardunderline">Fresh releases picked just for you.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage11.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Road Trip Vibes</p>
+                        <p class="card-info cardunderline">Perfect songs for your next journey</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="musicimage12.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Country Heat</p>
+                        <p class="card-info cardunderline">Modern country hits with classic feels.</p>
+                    </div>
+                </div>
+
+                <h2>Mythology Podcasts</h2>                                     <!-- Cards Section-7 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="mythology1.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Bhagavad Gita</p>
+                        <p class="card-info cardunderline">Sacred verses for peace and wisdom.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="mythology2.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Ayurveda</p>
+                        <p class="card-info cardunderline">Healing chants for mind and body.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="mythology3.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Ramayan</p>
+                        <p class="card-info cardunderline">Timeless tales of devotion and dharma.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="mythology4.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Hanuman Chalisa</p>
+                        <p class="card-info cardunderline">Powerful chants for strength and faith.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="mythology5.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">The Quran</p>
+                        <p class="card-info cardunderline">Divine recitation for spiritual reflection.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="mythology6.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">The Holy Bible</p>
+                        <p class="card-info cardunderline">Holy scriptures filled with faith and hope.</p>
+                    </div>
+                </div>
+
+                <h2>Financial Audiobooks</h2>                                   <!-- Cards Section-8 books -->
+                <div class="cards-container">
+                    <div class="bookscard">
+                        <div class="bookscard-img-wrapper">
+                            <img src="books1.jpg" class="bookscard-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Rich Dad Poor..</p>
+                        <p class="card-info cardunderline">Learn how money works and build..</p>
+                    </div>
+                    <div class="bookscard">
+                        <div class="bookscard-img-wrapper">
+                            <img src="books2.jpg" class="bookscard-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">The Intelligent..</p>
+                        <p class="card-info cardunderline">Classic guide to smart and long-term..</p>
+                    </div>
+                    <div class="bookscard">
+                        <div class="bookscard-img-wrapper">
+                            <img src="books3.png" class="bookscard-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">The Psychology..</p>
+                        <p class="card-info cardunderline">Timeless lessons on wealth, behavior and..</p>
+                    </div>
+                    <div class="bookscard">
+                        <div class="bookscard-img-wrapper">
+                            <img src="books4.jpg" class="bookscard-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Think and Grow..</p>
+                        <p class="card-info cardunderline">Success principles to build wealth and..</p>
+                    </div>
+                    <div class="bookscard">
+                        <div class="bookscard-img-wrapper">
+                            <img src="books5.jpg" class="bookscard-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">The Richest Man..</p>
+                        <p class="card-info cardunderline">Ancient financial wisdom for saving..</p>
+                    </div>
+                    <div class="bookscard">
+                        <div class="bookscard-img-wrapper">
+                            <img src="books6.jpg" class="bookscard-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">$100 Startup</p>
+                        <p class="card-info cardunderline">Start a business with low money and big..</p>
+                    </div>
+                </div>
+                
+                <h2>Apple music playlists</h2>                                  <!-- Cards Section-9 -->
+                <div class="cards-container">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="applemusic1.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Chill Radio</p>
+                        <p class="card-info cardunderline">Laid-back tracks for relaxed listening.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="applemusic2.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Top Hits Radio</p>
+                        <p class="card-info cardunderline">The biggest songs trending worldwide.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="applemusic3.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Hits Radio</p>
+                        <p class="card-info cardunderline">Non-stop chart-topping hits.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="applemusic4.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Country Radio</p>
+                        <p class="card-info cardunderline">Today's hottest country music.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="applemusic5.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Music Radio</p>
+                        <p class="card-info cardunderline">Top Latin tracks from around the world.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img src="applemusic6.webp" class="card-img" alt="cardimage">
+                            <img src="cardplaycircle.png" class="cardplay-btn" alt="cardplaycircle">
+                        </div>
+                        <p class="card-title cardunderline">Club Radio</p>
+                        <p class="card-info cardunderline">High-energy dance and party anthems.</p>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="spotify-footer">                                     <!-- Footer -->
+                <hr class="horizontalline">
+                <div class="footer-container">
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Jobs</a>
+                        <a href="#">For the Record</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Communities</h4>
+                        <a href="#">For Artists</a>
+                        <a href="#">Developers</a>
+                        <a href="#">Advertising</a>
+                        <a href="#">Investors</a>
+                        <a href="#">Vendors</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Useful links</h4>
+                        <a href="#">Support</a>
+                        <a href="#">Free Mobile App</a>
+                        <a href="#">Popular by Country</a>
+                        <a href="#">Import your music</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Spotify Plans</h4>
+                        <a href="#">Premium Lite</a>
+                        <a href="#">Premium Standard</a>
+                        <a href="#">Premium Platinum</a>
+                        <a href="#">Premium Student</a>
+                        <a href="#">Spotify Free</a>
+                    </div>
+                    <div class="footer-social">
+                        <div>
+                            <img src="footer1.svg">
+                        </div>
+                        <div>
+                            <img src="footer2.svg">
+                        </div>
+                        <div>
+                            <img src="footer3.svg">
+                        </div>
+                    </div>
+                </div>
+
+                <br>
+                <hr class="horizontalline">
+                <div class="footer-bottom">
+                    <div class="footer-bottom-links">
+                        <a href="#">Legal</a>
+                        <a href="#">Safety&PrivacyCenter</a>
+                        <a href="#">PrivacyPolicy</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">AboutAds</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                <div class="footer-copyright">
+                    <span class="material-symbols-outlined">copyright</span>
+                    <p>2026 Spotify AB</p>
+                </div>
+                </div>
+            </footer>
+        </div>
+
+        <div class="music-player">                                              <!-- Music Player -->
+            <div class="album hideat700">                                       <!-- Album -->
+                <img src="playbarimage.webp">
+                <p>Sher-E-Baloch</p>
+                <div>
+                    <span class="material-symbols-outlined">favorite</span>
+                    &nbsp;
+                    <span class="material-symbols-outlined">featured_play_list</span>
+                </div>
+            </div>
+
+            <div class="player">                                                <!-- Main Player -->
+                <div class="player-controls">
+                    <span class="material-symbols-outlined">shuffle</span>
+                    <span class="material-symbols-outlined">skip_previous</span>
+                    <span class="material-symbols-outlined mainplaycircle">play_circle</span>
+                    <span class="material-symbols-outlined">skip_next</span>
+                    <span class="material-symbols-outlined">repeat</span>
+                </div>
+                <div class="playback-bar">
+                    <span>00:00</span>
+                    &nbsp;
+                    <input class="progress-bar" type="range" value="30" min="0" max="100">
+                    &nbsp;
+                    <span>3:20</span>
+                </div>
+            </div>
+
+            <div class="controls hideat1100">                                   <!-- Controls -->
+                <span class="material-symbols-outlined">lyrics</span>
+                <span class="material-symbols-outlined">queue_music</span>
+                <span class="material-symbols-outlined">mobile_share_stack</span>
+                <span class="material-symbols-outlined">volume_up</span>
+                &nbsp;
+                    <input class="progress-bar miniprogress-bar" type="range" value="80" min="0" max="100">
+                <span class="material-symbols-outlined">picture_in_picture_alt</span>
+                <span class="material-symbols-outlined">crop_free</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
